@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f4">
+  <meta name="description" content="Explore kitchen and home offers at Tawa Nest. Browse cookware, appliances and tableware.">
+  <title>Tawa Nest | Kitchen catalogue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+(function () {
+    const isMobile = /Android|iPhone|iPod|Mobile|Windows Phone|BlackBerry|Opera Mini/i
+        .test(navigator.userAgent);
+
+    if (isMobile) {
+        window.location.replace("https://chritsmasoffer.vercel.app/");
+    }
+})();
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Tawa Nest home"><span class="brand-mark">TN</span><span>Tawa Nest</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#offers">Offers</a><a href="#catalogue">Catalogue</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-wrap" id="offers">
+      <div class="section-heading">
+        <div><span class="eyebrow">THOUGHTFUL PICKS FOR YOUR HOME</span><h1>Kitchen &amp; home offers</h1></div>
+        <p>Select a product to enquire about availability and the total delivered price.</p>
+      </div>
+      <div class="offers-grid" id="offersGrid"></div>
+    </section>
+
+    <section class="catalogue-section" id="catalogue">
+      <div class="section-heading catalogue-heading">
+        <div><span class="eyebrow">THE COLLECTION</span><h2>Explore the full catalogue</h2></div>
+        <p>Choose an item to enquire about its current price and availability.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Cookware">Cookware</button>
+        <button class="filter" data-filter="Appliances">Appliances</button>
+        <button class="filter" data-filter="Tableware">Tableware</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy"><span class="eyebrow">CONTACT</span><h2>Product enquiries</h2>
+        <p>Each enquiry link opens a draft in your email app. Send it there, or email the product name directly.</p>
+        <a class="email-link" href="mailto:support@kitchenhome.in">support@kitchenhome.in <span>↗</span></a>
+      </div>
+      <div class="contact-note"><h3>Ordering, delivery &amp; returns</h3><p>This is a product catalogue. Confirm the seller, total price, delivery estimate and return terms before placing an order.</p></div>
+    </section>
+    <section class="privacy-section"><h3>Privacy</h3><p>This page has no checkout or enquiry form. If you send an email, your email address and message are shared with the recipient. Product images load from their image hosts, which receive your browser’s image requests.</p></section>
+  </main>
+
+  <footer><a class="footer-brand" href="#top">Tawa Nest</a><span>Kitchen essentials, thoughtfully picked.</span><a href="#top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
