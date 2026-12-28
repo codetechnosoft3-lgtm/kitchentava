@@ -1,4 +1,4 @@
-const email = "support@kitchenhome.in";
+const email = "support@fastrasoi.in";
 const products = [
  {brand:"Prestige",name:"Svachh Nakshatra Plus pressure handi",desc:"5 litres · Hard anodised · Induction base",category:"Cookware",img:"https://m.media-amazon.com/images/I/713Kl1I0CyL._SL1500_.jpg",offer:"Pressure cooker",price:"₹278"},
  {brand:"Prestige",name:"Iris Plus mixer grinder",desc:"750 W · 4 jars",category:"Appliances",img:"https://m.media-amazon.com/images/I/51ZykaL8q6L._SL1200_.jpg",offer:"Mixer grinder",price:"₹350"},
